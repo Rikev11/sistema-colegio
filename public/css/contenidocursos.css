@@ -1,0 +1,54 @@
+
+.nav {
+    width: 300px;
+}
+
+.list {
+    width: 100%;
+    padding: 0;
+}
+
+.nav_link {
+    display: block;
+    padding: 15px;
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+.nav_link:hover {
+    background: #1e40af;
+}
+
+.list_show {
+    display: none;
+    padding-left: 15px;
+}
+
+
+.list_show.active {
+    display: block;
+}
+
+
+.list_inside {
+    margin: 5px 0;
+}
+
+
+.nav_link--inside {
+    display: block;
+    padding: 10px;
+    background: #f1f5f9;
+    color: #1e293b;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav_link--inside:hover {
+    background: #e2e8f0;
+}

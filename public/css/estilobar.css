@@ -1,0 +1,109 @@
+*, *::after, *::before{
+    box-sizing: border-box;
+}
+
+body{
+    margin:0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    min-height:100vh;
+    background-size:cover;
+    background-image:linear-gradient(135deg,#4f46e5,#3b82f6);
+}
+
+
+.dashboard{
+    display:flex;
+    min-height:100vh;
+}
+
+
+
+.sidebar{
+    width:250px;
+    flex-shrink:0;
+
+    background-color:white;
+    border-radius:10px;
+    margin:20px;
+    padding:2rem 1rem;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.sidebar:hover .sidebar_element{
+    grid-template-columns:40px 1fr;
+}
+
+.sidebar_list{
+    list-style:none;
+    padding:0;
+
+    min-height:600px;
+
+    display:flex;
+    flex-direction:column;
+    gap:.4rem;
+}
+
+/* Elementos del sidebar */
+
+.sidebar_element{
+    padding:.8rem 1.3rem;
+    border-radius:6px;
+
+    display:grid;
+    align-items:center;
+    grid-template-columns:40px 0fr;
+
+    color:#526581;
+    fill:#8491a5;
+
+    transition:all .25s ease;
+}
+
+.sidebar_element:not(:has(.sidebar_icon--logo)):hover{
+    background-color:#007aff;
+    color:#fff;
+    fill:#fff;
+    cursor:pointer;
+}
+
+.sidebar_element:has(.sidebar_icon--logo){
+    margin-bottom:1rem;
+}
+
+/* Iconos */
+
+.sidebar_icon{
+    width:100%;
+    overflow:hidden;
+    justify-self:center;
+}
+
+.sidebar_icon--logo{
+    max-width:30px;
+}
+
+.sidebar_logo,
+.sidebar_text{
+    padding-left:1.3rem;
+}
+
+.sidebar_hide{
+    overflow:hidden;
+}
+
+/* Links */
+
+.sidebar_link{
+    display:contents;
+    text-decoration:none;
+    color:inherit;
+}
+
+/* Contenido principal */
+
+.main_content{
+    flex:1;
+    padding:50px 60px;
+}

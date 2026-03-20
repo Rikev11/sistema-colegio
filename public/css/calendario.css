@@ -1,0 +1,12 @@
+.calendar-container{
+width:100%;
+max-width:900px;
+margin:60px auto;
+}
+
+#calendar{
+width:100%;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+border-radius:10px;
+overflow:hidden;
+}
